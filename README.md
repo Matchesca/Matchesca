@@ -18,7 +18,7 @@
 ## 🛠️ Languages & Tools
 <p align="center">
   <a href="https://github.com/matchesca">
-    <img height="180em" src="https://github-stats-beta-dun.vercel.app/api/top-langs/?langs_count=8&layout=compact&theme=synthwave&border_radius=10" alt="Top Languages" />
+    <img height="180em" src="https://github-stats-beta-dun.vercel.app/api/top-langs/?username=matchesca&langs_count=8&layout=compact&theme=synthwave&border_radius=10" alt="Top Languages" />
   </a>
 </p>
 
