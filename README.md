@@ -11,7 +11,7 @@
   <img src="https://streak-stats.demolab.com/?user=matchesca&theme=synthwave&hide_border=true&cache_seconds=86400" alt="matchesca's GitHub Streak" width="49%" />
 </p>
 <p align="center">
-  <img height="280em" src="https://github-stats-beta-dun.vercel.app/graph?username=matchesca&theme=synthwave&radius=10" alt="matchesca's Activity Graph" />
+  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=matchesca&theme=synthwave&radius=10" alt="matchesca's Activity Graph" />
 </p>
 
 
